@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my data analysis projects, dashboards, and skills.
 
-**Live Site:** [View Portfolio](https://prosperchukwuma.github.io/prosperchukwuma.github.io)
+**Live Site:** [View Portfolio](https://prosperchukwuma.github.io/)
 
 ---
 
