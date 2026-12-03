@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my data analysis projects, dashboards, and skills.
 
-**Live Site:** [View Portfolio](https://your-username.github.io/your-repo-name)
+**Live Site:** [View Portfolio](https://prosperchukwuma.github.io/prosperchukwuma.github.io)
 
 ---
 
@@ -12,7 +12,7 @@ I'm Prosper Chukwuma, a Data Analyst based in Abuja, Nigeria.
 
 I turn raw data into clear dashboards and insights that help businesses make better decisions.
 
-I work with Excel, SQL, Power BI, and Python to clean, analyze, and visualize data.
+I work with Excel, SQL, Power BI, and Python to clean, analyze and visualize data.
 
 ---
 
@@ -27,15 +27,15 @@ I work with Excel, SQL, Power BI, and Python to clean, analyze, and visualize da
 
 ## Featured Projects
 
-### 1. Logistics Company Data Analysis
+### 1. [Your Second Project Name]
+[Write 1 line about what it does]
+**Tools:** Excel
+
+### 2. Logistics Company Data Analysis
 Power BI dashboard analyzing logistics operations, deliveries, and performance.
 
-**Tools:** Power BI, Excel
 
-### 2. [Your Second Project Name]
-[Write 1 line about what it does]
-
-**Tools:** SQL, Power BI
+**Tools:** Power BI, Data Visualizaton
 
 ### 3. [Your Third Project Name]
 [Write 1 line about what it does]
@@ -46,9 +46,9 @@ Power BI dashboard analyzing logistics operations, deliveries, and performance.
 
 ## Contact
 
-- **LinkedIn:** [linkedin.com/in/your-link]
-- **GitHub:** [github.com/your-username]
-- **Email:** [your-email@gmail.com]
+- **LinkedIn:** [www.linkedin.com/in/prosper-chukwuma]
+- **GitHub:** [github.com/prosperchukwuma]
+- **Email:** [prosperrchukwuma@gmail.com]
 
 ---
 
